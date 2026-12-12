@@ -1,0 +1,7 @@
+// Copy this file to Config.mc and fill in your values. Config.mc is not committed to the repository.
+// REPO: your GitHub repository, "owner/name".
+// TOKEN: a fine-grained GitHub token with read-only "Contents" access to that one repository.
+module Config {
+    const REPO = "uzivatel/denik-formy-hodinky";
+    const TOKEN = "github_pat_DOPLNIT";
+}

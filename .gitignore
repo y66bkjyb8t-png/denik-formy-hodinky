@@ -1,0 +1,5 @@
+garmin/source/Config.mc
+garmin/bin/
+*.prg
+*.der
+*.pem
