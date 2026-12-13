@@ -30,9 +30,16 @@ function todayKey() as String {
 }
 
 (:glance)
-function dateKey(m) as String {
+function dateKey(m as Time.Moment) as String {
     var i = Gregorian.info(m, Time.FORMAT_SHORT);
-    return i.year.format("%04d") + "-" + (i.month as Number).format("%02d") + "-" + i.day.format("%02d");
+    return (i.year as Number).format("%04d") + "-" + (i.month as Number).format("%02d") + "-" + (i.day as Number).format("%02d");
+}
+
+// substring that never returns null
+(:glance)
+function sub(s as String, a as Number, b as Number) as String {
+    var r = s.substring(a, b);
+    return r == null ? "" : r;
 }
 
 // "2027-01-04" -> 20270104, for comparing days without string comparison.
@@ -41,5 +48,11 @@ function keyNum(k as String) as Number {
     if (k.length() < 10) {
         return 0;
     }
-    return (k.substring(0, 4).toNumber() as Number) * 10000 + (k.substring(5, 7).toNumber() as Number) * 100 + (k.substring(8, 10).toNumber() as Number);
+    var y = sub(k, 0, 4).toNumber();
+    var m = sub(k, 5, 7).toNumber();
+    var d = sub(k, 8, 10).toNumber();
+    if (y == null || m == null || d == null) {
+        return 0;
+    }
+    return y * 10000 + m * 100 + d;
 }
