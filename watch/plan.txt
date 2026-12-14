@@ -1,7 +1,4 @@
-@|12. 12. 21:16
-#|2026-12-13|Ne 13. 12.
-W|Procházka s Bonnie ~60 min
-D|Bonnie: Základ
+@|14. 12. 4:46
 #|2026-12-14|Po 14. 12.
 B|Lehký běh 25 min - tep do 150, cca 4 km
 D|Bonnie: Základ
@@ -21,3 +18,13 @@ N|Kontrolní bod: do dneška veterinář (zelená pro plnou zátěž Bonnie?).
 #|2026-12-16|St 16. 12.
 W|Procházka s Bonnie ~60 min
 D|Bonnie: Základ
+#|2026-12-17|Čt 17. 12.
+Q|Tvrdý běh 59 min - tep na úsecích do 183, cca 10,5 km
+D|Bonnie: Procházka ~60 min
+N|Prahové úseky o 0,5 km delší než 10. 12. ve stejném tempu: porovnej tep na úsecích.
+N|Hodinky:
+N|1) Zahřátí 15:00, tep do 155.
+N|2) Opakovat 3x: Běh 2,00 km, tempo 4:50-4:55 /km + Zotavení 2:30 klus.
+N|3) Zklidnění 10:00, tep do 145.
+N|Rovina nebo ovál ČZU.
+N|...
