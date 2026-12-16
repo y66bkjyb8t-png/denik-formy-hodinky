@@ -1,13 +1,4 @@
-@|15. 12. 4:46
-#|2026-12-15|Út 15. 12.
-B|Lehký běh 80 min - tep do 150, cca 12 km
-D|Bonnie: Procházka ~60 min (šetříme ji na výšlap 19. 12.)
-N|Dlouhý běh bez Bonnie, +0,5 km.
-N|Hodinky: 1 krok Běh 80:00, cíl tep 120-150, bez tempa.
-N|Převážně rovina, do kopce chůze nad 150.
-N|Sacharidy 2-3 h předem, voda s sebou.
-N|Těžké nohy nebo tep na rovině nad 150 -> zkrať na 55 min.
-N|Kontrolní bod: do dneška veterinář (zelená pro plnou zátěž Bonnie?).
+@|16. 12. 4:46
 #|2026-12-16|St 16. 12.
 W|Procházka s Bonnie ~60 min
 D|Bonnie: Základ
@@ -24,3 +15,13 @@ N|...
 #|2026-12-18|Pá 18. 12.
 W|Procházka s Bonnie ~60 min
 D|Bonnie: Procházka ~60 min, den před výšlapem
+#|2026-12-19|So 19. 12.
+W|Výšlap s Bonnie 15 km, pomalu
+D|Bonnie: Dlouhý výšlap 15 km (dogtrekking MID)
+N|Příprava na dogtrekking MID (březen 2027).
+N|Chůze, po rovině a z kopce klidně klus, do kopce chůze.
+N|Voda pro Bonnie každou hodinu, malé jídlo každé 2-3 h, po výšlapu kontrola tlapek a balzám.
+N|Nad ~15 st.C zkrátit nebo zpomalit.
+N|Další výšlap prodloužit jen když je Bonnie druhý den čilá a bez ztuhlosti.
+N|Fáze 2 (15. 12. - 31. 1.): výšlap každý týden 15 -> 20 km.
+N|...
