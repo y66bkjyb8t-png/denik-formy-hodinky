@@ -1,7 +1,4 @@
-@|16. 12. 4:46
-#|2026-12-16|St 16. 12.
-W|Procházka s Bonnie ~60 min
-D|Bonnie: Základ
+@|17. 12. 4:46
 #|2026-12-17|Čt 17. 12.
 Q|Tvrdý běh 59 min - tep na úsecích do 183, cca 10,5 km
 D|Bonnie: Procházka ~60 min
@@ -25,3 +22,8 @@ N|Nad ~15 st.C zkrátit nebo zpomalit.
 N|Další výšlap prodloužit jen když je Bonnie druhý den čilá a bez ztuhlosti.
 N|Fáze 2 (15. 12. - 31. 1.): výšlap každý týden 15 -> 20 km.
 N|...
+#|2026-12-20|Ne 20. 12.
+W|Procházka s Bonnie (den po výšlapu)
+D|Bonnie: Jen klidná procházka, kontrola tlapek a čilosti
+N|Pravidlo dogtrekkingu: po výšlapu 1 den jen procházka.
+N|Je-li Bonnie ztuhlá nebo unavená, další výšlap neprodlužovat.
