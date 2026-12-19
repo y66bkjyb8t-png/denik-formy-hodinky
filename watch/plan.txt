@@ -1,14 +1,4 @@
-@|18. 12. 16:46
-#|2026-12-18|Pá 18. 12.
-B|Lehký běh 40 min - tep do 145, cca 6 km
-D|Bonnie: Procházka ~60 min, den před výšlapem
-N|První běh po nemoci (poslední běh 6. 12.), bez Bonnie, ta má jen procházku před zítřejším výšlapem.
-N|Hodinky: 1 krok Běh 40:00, cíl tep 120-145, bez tempa.
-N|Prvních 5 min hodně pomalu.
-N|Rovina, okruh kolem domu, ať jde kdykoli zkrátit.
-N|Nad 145 zpomal, do kopce chůze.
-N|Stop a domů chůzí: tep na rovině drží nad 150 i při pomalém klusu, kašel, tlak na hrudi, závrať nebo nezvyklá únava.
-N|...
+@|19. 12. 4:46
 #|2026-12-19|So 19. 12.
 W|Výšlap s Bonnie 15 km, pomalu
 D|Bonnie: Dlouhý výšlap 15 km (dogtrekking MID)
@@ -31,3 +21,11 @@ N|Třetí běh týdne, krátký a volný, bez Bonnie.
 N|Hodinky: 1 krok Běh 25:00, cíl tep 120-150, bez tempa.
 N|Rovina.
 N|Po náročném sobotním výšlapu nebo s těžkýma nohama zkrať na 15-20 min.
+#|2026-12-22|Út 22. 12.
+B|Lehký běh s Bonnie 80 min - tep do 155, cca 13 km
+D|Bonnie: Delší běh s tebou (jen se zelenou od veterináře)
+N|Dlouhý běh, poprvé s Bonnie nad 10 km.
+N|Hodinky: 1 krok Běh 80:00, cíl tep 120-155, bez tempa.
+N|Zvlněný terén, do kopce chůze nad 155, z kopce Bonnie brzdi.
+N|Voda pro oba, sacharidy 2-3 h předem.
+N|Bez zelené od veterináře nebo s ještě ztuhlou Bonnie běž bez ní: 80 min, tep 120-150 (~12 km).
