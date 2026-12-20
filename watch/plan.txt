@@ -1,14 +1,4 @@
-@|19. 12. 4:46
-#|2026-12-19|So 19. 12.
-W|Výšlap s Bonnie 15 km, pomalu
-D|Bonnie: Dlouhý výšlap 15 km (dogtrekking MID)
-N|Příprava na dogtrekking MID (březen 2027).
-N|Chůze, po rovině a z kopce klidně klus, do kopce chůze.
-N|Voda pro Bonnie každou hodinu, malé jídlo každé 2-3 h, po výšlapu kontrola tlapek a balzám.
-N|Nad ~15 st.C zkrátit nebo zpomalit.
-N|Další výšlap prodloužit jen když je Bonnie druhý den čilá a bez ztuhlosti.
-N|Fáze 2 (15. 12. - 31. 1.): výšlap každý týden 15 -> 20 km.
-N|...
+@|20. 12. 4:46
 #|2026-12-20|Ne 20. 12.
 W|Procházka s Bonnie (den po výšlapu)
 D|Bonnie: Jen klidná procházka, kontrola tlapek a čilosti
@@ -29,3 +19,6 @@ N|Hodinky: 1 krok Běh 80:00, cíl tep 120-155, bez tempa.
 N|Zvlněný terén, do kopce chůze nad 155, z kopce Bonnie brzdi.
 N|Voda pro oba, sacharidy 2-3 h předem.
 N|Bez zelené od veterináře nebo s ještě ztuhlou Bonnie běž bez ní: 80 min, tep 120-150 (~12 km).
+#|2026-12-23|St 23. 12.
+W|Procházka s Bonnie ~60 min
+D|Bonnie: Základ (den po běhu s tebou)
