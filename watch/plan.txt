@@ -1,14 +1,4 @@
-@|20. 12. 16:46
-#|2026-12-20|Ne 20. 12.
-Q|Tvrdý běh 35 min - tep na úsecích do 175, cca 5,5 km
-D|Bonnie: Jen klidná procházka, kontrola tlapek a čilosti
-N|Krátký fartlek po nemoci místo vynechaného prahu, bez Bonnie (ta má jen klidnou procházku).
-N|Hodinky:
-N|1) Zahřátí 12:00, tep do 150.
-N|2) Opakovat 6x: Běh 1:00 svižně, úsilí 7/10, tempo 4:45-5:00 /km + Zotavení 1:30 volný klus.
-N|3) Zklidnění 8:00, tep do 145.
-N|Osvětlená rovina, na náledí jen podle úsilí.
-N|...
+@|21. 12. 4:46
 #|2026-12-21|Po 21. 12.
 B|Lehký běh 25 min - tep do 150, cca 4 km
 D|Bonnie: Základ (2 dny po výšlapu)
@@ -27,3 +17,12 @@ N|Bez zelené od veterináře nebo s ještě ztuhlou Bonnie běž bez ní: 80 mi
 #|2026-12-23|St 23. 12.
 W|Procházka s Bonnie ~60 min
 D|Bonnie: Základ (den po běhu s tebou)
+#|2026-12-24|Čt 24. 12.
+Q|Tvrdý běh 51 min - tep na úsecích do 185, cca 8 km
+D|Bonnie: Procházka ~60 min
+N|Vánoční kopce: midové tratě bývají zvlněné a v kopcích ztrácíš ~40 s/km (Břežany, Zaječov).
+N|Hodinky:
+N|1) Zahřátí 15:00, tep do 155.
+N|2) Opakovat 8x: Běh 1:15 do kopce (sklon 5-8 %, úsilí 8/10, krátký rychlý krok) + Zotavení 2:00 klus dolů.
+N|3) Zklidnění 10:00, tep do 145.
+N|Na náledí místo kopců 8x 1:00 svižně po rovině podle úsilí.
