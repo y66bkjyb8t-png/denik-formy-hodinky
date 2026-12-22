@@ -1,11 +1,4 @@
-@|21. 12. 4:46
-#|2026-12-21|Po 21. 12.
-B|Lehký běh 25 min - tep do 150, cca 4 km
-D|Bonnie: Základ (2 dny po výšlapu)
-N|Třetí běh týdne, krátký a volný, bez Bonnie.
-N|Hodinky: 1 krok Běh 25:00, cíl tep 120-150, bez tempa.
-N|Rovina.
-N|Po náročném sobotním výšlapu nebo s těžkýma nohama zkrať na 15-20 min.
+@|22. 12. 4:46
 #|2026-12-22|Út 22. 12.
 B|Lehký běh s Bonnie 80 min - tep do 155, cca 13 km
 D|Bonnie: Delší běh s tebou (jen se zelenou od veterináře)
@@ -26,3 +19,6 @@ N|1) Zahřátí 15:00, tep do 155.
 N|2) Opakovat 8x: Běh 1:15 do kopce (sklon 5-8 %, úsilí 8/10, krátký rychlý krok) + Zotavení 2:00 klus dolů.
 N|3) Zklidnění 10:00, tep do 145.
 N|Na náledí místo kopců 8x 1:00 svižně po rovině podle úsilí.
+#|2026-12-25|Pá 25. 12.
+W|Procházka s Bonnie ~60 min
+D|Bonnie: Procházka ~60 min, den před výšlapem
