@@ -1,7 +1,14 @@
-@|25. 12. 4:46
+@|25. 12. 16:46
 #|2026-12-25|Pá 25. 12.
-W|Procházka s Bonnie ~60 min
+Q|Tvrdý běh 30 min - tep na úsecích do 180, cca 5,5 km
+S|Splněno
 D|Bonnie: Procházka ~60 min, den před výšlapem
+N|Tempo po nemoci, bez Bonnie (hotspot).
+N|0) 20 min procházka se psy, pak hned bez prodlevy běh.
+N|1) Zahřátí 5:00 velmi volně, tep 140-150, v poslední minutě 2-3 rovinky po 15 s.
+N|2) 3x Běh 5:00 @ 4:45 /km (první minuta 1. úseku 4:50) + 2:00 Odpočinek jako volný klus.
+N|3) Zklidnění 5:00, tep do 145.
+N|Tep na úseku nad 180 -> další úsek 4:50-4:55; kašel, těžké nohy nebo tep při zahřátí na rovině nad 155 -> jen 25 min lehce do 150.
 #|2026-12-26|So 26. 12.
 W|Výšlap s Bonnie 16 km, pomalu
 D|Bonnie: Dlouhý výšlap 16 km (dogtrekking MID)
