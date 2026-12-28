@@ -1,9 +1,4 @@
-@|27. 12. 16:46
-#|2026-12-27|Ne 27. 12.
-W|Procházka s Bonnie (den po výšlapu)
-D|Bonnie: Jen klidná procházka, kontrola tlapek a čilosti
-N|Pravidlo dogtrekkingu: po výšlapu 1 den jen procházka.
-N|Je-li Bonnie ztuhlá nebo unavená, další výšlap neprodlužovat.
+@|28. 12. 4:46
 #|2026-12-28|Po 28. 12.
 B|Lehký běh 25 min - tep do 145, cca 3,5 km
 D|Bonnie: Základ (2 dny po výšlapu)
@@ -21,3 +16,12 @@ N|Hotspot nezhojený nebo Bonnie po výšlapu ztuhlá -> běž bez ní, tep 120-
 #|2026-12-30|St 30. 12.
 W|Procházka s Bonnie ~60 min
 D|Bonnie: Základ (den po běhu s tebou)
+#|2026-12-31|Čt 31. 12.
+Q|Tvrdý běh 45 min - tep na úsecích do 185, cca 7 km
+D|Bonnie: Procházka ~60 min
+N|Cihovice: kopce místo prahu na rovině (náhrada za vynechané kopce 24. 12.), bez Bonnie.
+N|Hodinky:
+N|1) Zahřátí 15:00, tep do 155.
+N|2) Opakovat 6x: Běh 1:15 do kopce (sklon 5-8 %, úsilí 8/10, krátký rychlý krok) + Zotavení 2:00 klus nebo chůze dolů.
+N|3) Zklidnění 10:00, tep do 145.
+N|Na náledí 6x 1:00 svižně po rovině podle úsilí; těžké nohy -> jen 30 min lehce do 150.
