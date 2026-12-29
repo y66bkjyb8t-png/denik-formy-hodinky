@@ -1,11 +1,4 @@
-@|28. 12. 4:46
-#|2026-12-28|Po 28. 12.
-B|Lehký běh 25 min - tep do 145, cca 3,5 km
-D|Bonnie: Základ (2 dny po výšlapu)
-N|Den po nejdelším běhu (11 km 27. 12.), regenerace bez Bonnie.
-N|Hodinky: 1 krok Běh 25:00, cíl tep 120-145, bez tempa, rovinky dnes vynech.
-N|Rovina.
-N|Těžké nohy nebo bolest lýtek či holení -> jen 15 min nebo procházka.
+@|29. 12. 4:46
 #|2026-12-29|Út 29. 12.
 B|Lehký běh s Bonnie 40 min - tep do 155, cca 6,5 km
 D|Bonnie: Běh s tebou 40 min (jen se zhojeným hotspotem)
@@ -25,3 +18,6 @@ N|1) Zahřátí 15:00, tep do 155.
 N|2) Opakovat 6x: Běh 1:15 do kopce (sklon 5-8 %, úsilí 8/10, krátký rychlý krok) + Zotavení 2:00 klus nebo chůze dolů.
 N|3) Zklidnění 10:00, tep do 145.
 N|Na náledí 6x 1:00 svižně po rovině podle úsilí; těžké nohy -> jen 30 min lehce do 150.
+#|2027-01-01|Pá 1. 1.
+W|Procházka s Bonnie ~60 min
+D|Bonnie: Procházka ~60 min, den před výšlapem
