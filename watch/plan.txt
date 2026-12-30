@@ -1,11 +1,4 @@
-@|29. 12. 4:46
-#|2026-12-29|Út 29. 12.
-B|Lehký běh s Bonnie 40 min - tep do 155, cca 6,5 km
-D|Bonnie: Běh s tebou 40 min (jen se zhojeným hotspotem)
-N|Poslední běh doma před Cihovicemi, kratší kvůli objemu týdne po 11 km.
-N|Hodinky: 1 krok Běh 40:00, cíl tep 120-155, bez tempa.
-N|Do kopce chůze nad 155, z kopce Bonnie brzdi.
-N|Hotspot nezhojený nebo Bonnie po výšlapu ztuhlá -> běž bez ní, tep 120-150 (~6 km).
+@|30. 12. 4:46
 #|2026-12-30|St 30. 12.
 W|Procházka s Bonnie ~60 min
 D|Bonnie: Základ (den po běhu s tebou)
@@ -21,3 +14,11 @@ N|Na náledí 6x 1:00 svižně po rovině podle úsilí; těžké nohy -> jen 30
 #|2027-01-01|Pá 1. 1.
 W|Procházka s Bonnie ~60 min
 D|Bonnie: Procházka ~60 min, den před výšlapem
+#|2027-01-02|So 2. 1.
+W|Výšlap s Bonnie 17 km, pomalu
+D|Bonnie: Dlouhý výšlap 17 km (dogtrekking MID)
+N|Příprava na dogtrekking MID (březen 2027).
+N|Chůze, po rovině a z kopce klidně klus, do kopce chůze.
+N|Voda pro Bonnie každou hodinu, malé jídlo každé 2-3 h, po výšlapu kontrola tlapek a balzám.
+N|Nad ~15 st.C zkrátit nebo zpomalit.
+N|Další výšlap prodloužit jen když je Bonnie druhý den čilá a bez ztuhlosti.
