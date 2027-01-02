@@ -1,7 +1,4 @@
-@|1. 1. 4:46
-#|2027-01-01|Pá 1. 1.
-W|Procházka s Bonnie ~60 min
-D|Bonnie: Procházka ~60 min, den před výšlapem
+@|2. 1. 4:46
 #|2027-01-02|So 2. 1.
 W|Výšlap s Bonnie 17 km, pomalu
 D|Bonnie: Dlouhý výšlap 17 km (dogtrekking MID)
@@ -30,3 +27,11 @@ N|Na pásu v XFitness Lysolaje hned po posilovně A (5:15, cviky v záložce Pos
 N|Kratší kvůli zítřejšímu dlouhému běhu.
 N|Hodinky: Běh na pásu 20:00, cíl tep 120-150, bez tempa, sklon 1 %.
 N|Nohy po posilování těžké -> zkrať na 15 min.
+#|2027-01-05|Út 5. 1.
+B|Lehký běh s Bonnie 75 min - tep do 155, cca 12 km
+D|Bonnie: Delší běh s tebou (3 dny po výšlapu)
+N|Dlouhý běh, +1 km proti 11 km z 27. 12.
+N|Hodinky: 1 krok Běh 75:00, cíl tep 120-155, bez tempa.
+N|Zvlněný terén, do kopce chůze nad 155, z kopce Bonnie brzdi, posledních 10 min bez zrychlování.
+N|Voda pro oba, sacharidy 2-3 h předem.
+N|Bonnie ztuhlá nebo hotspot -> běž bez ní: 80 min, tep 120-150 (~12 km).
